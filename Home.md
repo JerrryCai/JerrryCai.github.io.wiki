@@ -3,6 +3,12 @@
 ![postern_画板 1](https://user-images.githubusercontent.com/90772267/196047303-05e575ee-ae21-475c-86f0-c5f4876a6687.jpg)
 ## Summary
 ### Requirement (Problem/Opportunity)
+1. Sometimes, couples waste money to paid same VIPs because they are not familiar with each other, and they do not know which accounts their partner can share.
+2. There are many steps to share accounts with others
+3. There are private issues
+4. Couples like sharing life with partners when sharing amusement accounts
+5. When people start the relationship with others, they are willing to share accounts with trust. However, when they break up, they can trust each other anymore
+### Solution
 
 ## Process
 ## Prototype
