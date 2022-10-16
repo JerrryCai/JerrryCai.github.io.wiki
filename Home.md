@@ -43,9 +43,11 @@ https://github.com/JerrryCai/DECO3500-Coca/wiki/Requirement-&-Solution-(Week5-We
 
 ## Team collaboration
 ### Yangxi Wang
-Yangxi Wang have joined and made contribution in research in interviews, making lo-fi prototypes, making high-fi prototypes, User tests for low-fi prototypes, making persona, making a poster, editing Wiki pages throughout the whole project. 
+Yangxi Wang have made contribution to research in interviews, making low-fi prototypes, making mid-fi prototypes, User tests for low-fi prototypes and mid-fi prototypes, making persona, making a poster and editing Wiki pages throughout the whole project. 
 ### Jiayue Cai
-
+Jiayue Cai have take part in research in interviews, User tests for low-fi prototypes, mid-fi prototypes and high-fi prototypes, editing Wiki pages and coding throughout the whole project.
 ### Siying Qian
+Siying Qian have participated in research in interviews, User tests for low-fi prototypes, mid-fi prototypes and high-fi prototypes, coding and editing a Readme file throughout the whole project.
 ### Yining Qiu
+Yining Qiu have made contribution to interviews, making low-fi prototypes,making mid-fi prototypes, making high-fi prototypes, User tests for low-fi prototypes, mid-fi prototypes and high-fi prototypes, editing Wiki pages throughout the whole project.
 
