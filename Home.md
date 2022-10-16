@@ -32,8 +32,10 @@ https://github.com/JerrryCai/DECO3500-Coca/wiki/Requirement-&-Solution-(Week5-We
 ### Link for functional Prototype
 
 ## Team collaboration
-Yangxi Wang
-Jiayue Cai
-Siying Qian
-Yining Qiu
+### Yangxi Wang
+Yangxi Wang have joined and made contribution in research in interviews, making lo-fi prototypes, making high-fi prototypes, User tests for low-fi prototypes, making persona, making a poster, editing Wiki pages throughout the whole project. 
+### Jiayue Cai
+
+### Siying Qian
+### Yining Qiu
 
