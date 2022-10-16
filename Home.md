@@ -28,6 +28,7 @@ https://github.com/JerrryCai/DECO3500-Coca/wiki/Requirement-&-Solution-(Week5-We
 ### High-fi Prototype
 
 ## Prototype
+### Instructions
 ### Link for High-fi Prototype
 ### Link for functional Prototype
 
