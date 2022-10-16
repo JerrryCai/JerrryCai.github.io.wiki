@@ -4,6 +4,7 @@
 ## Summary
 ### Target user
 **Coupe**
+![pexels-min-an-1004014](https://user-images.githubusercontent.com/90772267/196050156-e487c416-4c46-41cd-a750-a5763fc2ff20.jpg)
 Persona link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Persona-(Week5)
 
 ### Requirement (Problem/Opportunity)
