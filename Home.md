@@ -9,6 +9,9 @@
 4. Couples like sharing life with partners when sharing amusement accounts
 5. When people start the relationship with others, they are willing to share accounts with trust. However, when they break up, they can trust each other anymore
 ### Solution
+1. Users can choose which accounts they can share and use shared accounts from their partner.
+2. When users decide to share accounts on the platform, their partner can use shared accounts permanently. 
+3. 
 
 ## Process
 ## Prototype
