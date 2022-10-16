@@ -18,7 +18,22 @@
 https://github.com/JerrryCai/DECO3500-Coca/wiki/Requirement-&-Solution-(Week5-Week9)
 
 ## Process
+### Literature Review
+### Interview One
+### Low-fi Prototype One
+### User Test for Low-fi Prototype One
+### Interview Two
+### Low-fi Prototype two & Mid-fi Prototype 
+### User Test for Mid-fi Prototype 
+### High-fi Prototype
 
 ## Prototype
+### Link for High-fi Prototype
+### Link for functional Prototype
+
 ## Team collaboration
+Yangxi Wang
+Jiayue Cai
+Siying Qian
+Yining Qiu
 
