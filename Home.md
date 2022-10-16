@@ -4,7 +4,9 @@
 ## Summary
 ### Target user
 **Coupe**
+
 Persona link:
+
 ### Requirement (Problem/Opportunity)
 1. Sometimes, couples waste money to paid same VIPs because they are not familiar with each other, and they do not know which accounts their partner can share.
 2. There are many steps to share accounts with others
