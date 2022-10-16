@@ -4,8 +4,7 @@
 ## Summary
 ### Target user
 **Coupe**
-
-Persona link:
+Persona link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Persona-(Week5)
 
 ### Requirement (Problem/Opportunity)
 1. Sometimes, couples waste money to paid same VIPs because they are not familiar with each other, and they do not know which accounts their partner can share.
