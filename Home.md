@@ -19,6 +19,10 @@ Persona link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Persona-(Week5)
 3. Social media will not be shared because social media relate to people’s privacy.
 4. There was a library and diary to help couples share and collect contents when sharing accounts.
 5. Users can decide to stop sharing accounts when they break up with their partner.
+
+Here is the scenario
+link:
+
 ### Link
 https://github.com/JerrryCai/DECO3500-Coca/wiki/Requirement-&-Solution-(Week5-Week9)
 
