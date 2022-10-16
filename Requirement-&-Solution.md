@@ -1,12 +1,12 @@
 # Requirements & Solutions
-**First research progress (Week5-Week6)**
-From literature review and first interview, there were some problems found. Firstly, there was a risk of account security if couple broke up and they knew each other’s accounts’ password or people’s passwords were leaked. Secondly, when people wanted to share their accounts with others except a ### ### family, there were many steps to finish sharing. Finally, when couple shared some accounts like social media, some private issues appeared.  
+## **First research progress (Week5-Week6)**
+From literature review and first interview, there were some problems found. Firstly, there was a risk of account security if couple broke up and they knew each other’s accounts’ password or people’s passwords were leaked. Secondly, when people wanted to share their accounts with others except a family, there were many steps to finish sharing. Finally, when couple shared some accounts like social media, some private issues appeared.  
 
 Below were solutions from requirements based on first research progress: 
 ![image](https://user-images.githubusercontent.com/90772267/196046425-05472b1d-e82e-4e73-80a8-799f37fa7006.png)
 
 
-**Second research Progress (Week7-Week9)**
+## **Second research Progress (Week7-Week9)**
 After the first evaluation from user test for low-fi prototype, testers complained that the kick-out function and decision of how long to share would cause distrust between a couple. Solutions did not consider couples’ emotion. Therefore, A second interview was conducted. There were some new opportunities and problems in this interview. Considering couples’ emotion, we will not focus on the risk of account security when they are sharing accounts to avoid cause distrust of couples.
 
 Include troublesome steps to share accounts and private issue found in last research, here are some new problems and opportunities found in second research progress. Firstly, sometimes, couples waste money to paid same VIPs because they are not familiar with each other, and they do not know which accounts their partner can share. Secondly, most interviewers expressed that they liked sharing life with their partner when sharing amusement accounts with their partner. When people use amusement accounts shared by partners and share interesting content with their partner through links on social media, their partner may forget to view and fail to find content because the information is overwhelming by other information on their social media. Thirdly, when people start the relationship with others, they are willing to share accounts with trust. However, when they break up, they can trust each other anymore.
