@@ -11,7 +11,8 @@
 ### Solution
 1. Users can choose which accounts they can share and use shared accounts from their partner.
 2. When users decide to share accounts on the platform, their partner can use shared accounts permanently. 
-3. 
+3. Social media will not be shared because social media relate to people’s privacy.
+4. There was a library and diary to help couples share and collect contents when sharing accounts.
 
 ## Process
 ## Prototype
