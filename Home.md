@@ -15,7 +15,7 @@
 4. There was a library and diary to help couples share and collect contents when sharing accounts.
 5. Users can decide to stop sharing accounts when they break up with their partner.
 ### Link
-
+https://github.com/JerrryCai/DECO3500-Coca/wiki/Requirement-&-Solution-(Week5-Week9)
 
 ## Process
 
