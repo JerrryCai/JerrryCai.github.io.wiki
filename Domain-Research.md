@@ -141,4 +141,11 @@ Four participants said it was not useful.
 * The app doesn't need it, and other social apps have similar features. It can add some interaction when sharing, similar to real-time comments.
 * There is no such need. It can add the feature of common likes to know each other's preferences.
 
+# Reference List:
+Bagherzandi, A., Jarecki, S., Saxena, N., & Lu, Y. (2011). Password-protected secret sharing. Proceedings of the 18th ACM Conference on Computer and Communications Security, 433–444. https://doi.org/10.1145/2046707.2046758
+Kaye, J. “Jofish.” (2011). Self-Reported Password Sharing Strategies. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 2619–2622. https://doi.org/10.1145/1978942.1979324
+Obada-Obieh, B., Huang, Y., & Beznosov, K. (2020). The Burden of Ending Online Account Sharing. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–13. https://doi.org/10.1145/3313831.3376632
+Sailaja, N., & Fowler, A. (2022). An Exploration of Account Sharing Practices on Media Platforms. ACM International Conference on Interactive Media Experiences, 141–150. https://doi.org/10.1145/3505284.3529974
+Singh, S., Cabraal, A., Demosthenous, C., Astbrink, G., & Furlong, M. (2007). Password sharing: Implications for security design based on social practice. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 895–904. https://doi.org/10.1145/1240624.1240759
+
 
