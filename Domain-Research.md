@@ -6,6 +6,7 @@ Reading the literature on password sharing, account sharing, and password manage
 1. to express trust in each other (Singh et al., 2007);
 1. to save money;
 1. recording life together.
+
 In addition, this technology page has many security and privacy issues. Password-sharing problems can occur when sharing accounts, such as device loss, computer virus attacks, or human compromise (Bagherzandi et al., 2011). In addition, everyone has different habits about setting passwords. Some users set the same password for all their accounts but, in some cases, only wish to share passwords for one or two accounts and cannot exclude the risk of other passwords being guessed. These information leaks can cause much-unwanted damage to users, and several issues can occur after sharing has ended:
 * the perceived or psychological burden on the account owner;
 * the use of non-shared accounts due to the reuse of passwords;
