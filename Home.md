@@ -23,14 +23,14 @@ Persona link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Persona-(Week5)
 Here is the scenario
 link:
 
-
 ### Link
 https://github.com/JerrryCai/DECO3500-Coca/wiki/Requirement-&-Solution-(Week5-Week9)
 
 ## Process
 ### Literature Review
+Findings：
+
 ### Interview One
-To understand real-life people's experiences about sharing accounts, we conducted an interview with 16 users. 
 Findings:
 1. Users have a high level of trust in their partner in a sharing relationship, but their trust in their partner decreases after a break-up;
 2. Account security issues;
@@ -112,6 +112,13 @@ Users are very satisfied with the share zone. Suggestions were mainly focused on
 
 ## Prototype
 ### Instructions
+1. Log in；
+2. Searching your partner；
+3. Adding accounts;
+4. Using shared accounts from your partner;
+5. Sharing interesting contents with your partner;
+6. generating a poster;
+7.
 
 ### Link for High-fi Prototype
 Link：https://xd.adobe.com/view/d4c78360-d76d-41f7-ae98-f7877419aa65-8194/
