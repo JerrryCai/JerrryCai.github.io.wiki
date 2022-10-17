@@ -1,3 +1,22 @@
+# Literature Review
+
+Accounts and passwords are the personal property of almost everyone in the era of digitalisation and the internet, which includes bank accounts, social media accounts, and entertainment accounts. Some users who have those accounts may share the accounts and passwords with others, so how to help them manage those properties become crucial. This paper will discuss the theme of recreational account sharing, drawing on literature research and user surveys and exploring the existing systems’ drawbacks to find room for improvements.
+
+Reading the literature on password sharing, account sharing, and password management has allowed us to identify problems and design opportunities on this topic. Passwords are generally a private thing that users hope them always secure and cannot be guessed by others, but some users may share them under the situations of corporations. In this context, we have focused on the target users of shared passwords from their partners' perspectives. At the same time, the position of target users is narrowed down by reading the investigation made by Joseph and his colleagues. In the research process, researchers used open-ended questions to identify the circumstances under which people would share accounts with which platforms. In other words, “who”, “where”, and “which situation” are the intentions of password sharing (Kaye, 2011). The survey data revealed that partners were the most common recipients of sharing. Therefore, we chose partners as our primary target users. The main needs of this segment of users for account sharing are:
+1. to express trust in each other (Singh et al., 2007);
+1. to save money;
+1. recording life together.
+In addition, this technology page has many security and privacy issues. Password-sharing problems can occur when sharing accounts, such as device loss, computer virus attacks, or human compromise (Bagherzandi et al., 2011). In addition, everyone has different habits about setting passwords. Some users set the same password for all their accounts but, in some cases, only wish to share passwords for one or two accounts and cannot exclude the risk of other passwords being guessed. These information leaks can cause much-unwanted damage to users, and several issues can occur after sharing has ended:
+* the perceived or psychological burden on the account owner;
+* the use of non-shared accounts due to the reuse of passwords;
+* the use of shared accounts even after sharing has ended, and;
+* the destruction of data within shared accounts (The Burden of Ending Online Account Sharing).
+
+These problems are not occasional but often occur after a couple breaks up. Password sharing and management are very complex, and many users also complain of insecurity and fear of retaliation from their exes. In summary, people need a secure, reliable, controlled, and personalised way of sharing accounts through which each account can be better protected and managed.
+
+In our application, we plan to make a function of sharing accounts and being able to manage them. As mentioned above, sharing accounts among couples is a way of expressing trust, saving money, and documenting the lives of two people. Therefore, in user interviews, we will start with these aspects to understand the fundamental interests of potential users. Through the social aspect, understand the needs of users. Of course, in the function of recording life, it can also enhance the feelings of two people. How to design a function that suits their needs through the mode of getting along with couples is an important part. For example, we hope the final application can meet the needs of different partners. At the same time, since the theme is account sharing, the research direction will still include how to better manage accounts, including understanding how users share passwords and how to manage account usage rights after an unfortunate breakup. In addition, the technology allows users to monitor which of their accounts are being used by others, and users have the right to stop others from using them. Users can also save their account data through cloud archiving so that they can fix it anytime if it is lost or corrupted. Finally, users can also use the program to change passwords, transfer data and delete accounts to ensure their privacy.
+
+
 # First-round interview
 We invited 16 participants, including nine males and seven females. Our interviews are primarily conducted via video calls, face-to-face and Zoom. 
 
