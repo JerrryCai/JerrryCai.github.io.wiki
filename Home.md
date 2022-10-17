@@ -112,8 +112,8 @@ Users are very satisfied with the share zone. Suggestions were mainly focused on
 
 ## Prototype
 ### Instructions
-1. Log in；
-2. Searching your partner；
+1. Log in as Robin；
+2. Searching your partner Cloe；
 3. On the home page, you can add accounts like the Netflix account to share;
 4. On the home page you can Use shared accounts like a Apple Music account from your partner;
 5. Go to Apple Music with the sharing account;
