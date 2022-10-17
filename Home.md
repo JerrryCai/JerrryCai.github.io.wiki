@@ -76,12 +76,15 @@ In the mid-fidelity prototype, we have enriched the content of the prototype and
 1. Log in page: users can add their own partner when logging in and registering, as shown in the image.
 
 ![image](https://user-images.githubusercontent.com/90772267/196152543-11ac51f9-b9d8-4bad-b37e-3347f6ba55a3.png)
+
 2. Home Page: once users have clicked on the Add account button, they can add the software to the account library. Users do not have to enter passwords again when using the accounts shared. 
 
 ![image](https://user-images.githubusercontent.com/90772267/196154810-f5d585b9-e9fc-4000-be59-0ac6c4d40490.png)
+
 3. Memory page: Userd can then share  favourite content on the memory page via the share button below with their partner to enjoy. They can also leave comments when sharing.
 
 ![image](https://user-images.githubusercontent.com/90772267/196155102-3dedd79a-ecda-4395-b237-5f592eb5e673.png)
+
 4. Personal page: In the user interface, we have placed the button to end the shared relationship in the left pull-down menu bar. This is so that the button is not too obvious and also to prevent users from touching it by mistake.
 
 ![image](https://user-images.githubusercontent.com/90772267/196156322-bbed7377-d794-4dd4-aa49-7ccdf37ef8a0.png)
