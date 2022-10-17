@@ -8,17 +8,17 @@
 Persona link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Persona-(Week5)
 
 ### Requirement (Problem/Opportunity)
-1. Sometimes, couples waste money to paid same VIPs because they are not familiar with each other, and they do not know which accounts their partner can share.
-2. There are many steps to share accounts with others
-3. There are private issues
-4. Couples like sharing life with partners when sharing amusement accounts
-5. When people start the relationship with others, they are willing to share accounts with trust. However, when they break up, they can trust each other anymore
+1. Sometimes, couples waste money to paid same VIPs because they are not familiar with each other, and they do not know which accounts their partner can share;
+2. There are many steps to share accounts with others;
+3. There are private issues;
+4. Couples like sharing life with partners when sharing amusement accounts;
+5. When people start the relationship with others, they are willing to share accounts with trust. However, when they break up, they can trust each other anymore;
 ### Solution
-1. Users can choose which accounts they can share and use shared accounts from their partner.
-2. When users decide to share accounts on the platform, their partner can use shared accounts permanently. 
-3. Social media will not be shared because social media relate to people’s privacy.
-4. There was a library and diary to help couples share and collect contents when sharing accounts.
-5. Users can decide to stop sharing accounts when they break up with their partner.
+1. Users can choose which accounts they can share and use shared accounts from their partner;
+2. When users decide to share accounts on the platform, their partner can use shared accounts permanently;
+3. Social media will not be shared because social media relate to people’s privacy;
+4. There was a library and diary to help couples share and collect contents when sharing accounts;
+5. Users can decide to stop sharing accounts when they break up with their partner;
 
 Here is the scenario
 link:
@@ -29,6 +29,10 @@ https://github.com/JerrryCai/DECO3500-Coca/wiki/Requirement-&-Solution-(Week5-We
 ## Process
 ### Literature Review
 ### Interview One
+To understand real-life people's experiences about sharing accounts, we conducted an interview with 16 users. the following issues were summarised:
+1. Users have a high level of trust in their partner in a sharing relationship, but their trust in their partner decreases after a break-up, which bothers users who have shared their account passwords directly;
+2. Users do not have a sense of ending account sharing, which may lead to account security issues arise;
+3. Users have to share their accounts individually each time they share them and cannot do so in a unified manner, which users find cumbersome;
 ### Low-fi Prototype One
 ### User Test for Low-fi Prototype One
 ### Interview Two
