@@ -31,6 +31,8 @@ Figure 16 sharing management
 ## Second evaluation (week8)
 Based on the feedback we received on stand-up this week, we realised that we were separating the software's practicality from the users' emotions. We had focused too much on securing the user's account and neglected the sense of the personal impact that the prototype design brought to the user's emotions. Since we were targeting couples more than any other application, we needed to focus on user emotions. For this reason, we conducted a user test and the second round of interviews.
 
+![image](https://user-images.githubusercontent.com/90772267/196170056-e86fec22-37e7-4a72-8a92-49382fd25569.jpg)
+
 In this evaluation, six participants (four females and two males) were recruited for the following user tests:
 * Let users complete two tasks respectively and observe their reactions: Add an account; Apply for the use of partner's accounts
 * Let users briefly describe their experience
