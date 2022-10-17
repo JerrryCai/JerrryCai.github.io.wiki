@@ -33,7 +33,16 @@ To understand real-life people's experiences about sharing accounts, we conducte
 1. Users have a high level of trust in their partner in a sharing relationship, but their trust in their partner decreases after a break-up, which bothers users who have shared their account passwords directly;
 2. Users do not have a sense of ending account sharing, which may lead to account security issues arise;
 3. Users have to share their accounts individually each time they share them and cannot do so in a unified manner, which users find cumbersome;
+
 ### Low-fi Prototype One
+Based on these issues, our team felt that there was a need to provide users with a good and secure account management program. To protect users' accounts, they could log in to the software they wanted to share their accounts with directly through the share zone, replacing the account and password sharing method. And to better monitor accounts, we have added a tracking system to share zone that allows users to see who is using their account. In addition to this, we have listened to our users and added a time limit to the original end of sharing feature. The time limit is set when an account is shared with someone else and will automatically end the sharing when the time is up, eliminating the embarrassment of the user having to actively end the sharing of their account.
+
+Below is the first Low-fi Prototype:
+![image](https://user-images.githubusercontent.com/90772267/196141570-548de683-c89c-45d2-b2a2-42e7e1c8f9c3.png)
+![image](https://user-images.githubusercontent.com/90772267/196141606-c85a39ba-040e-4449-9089-e1be5658b518.png)
+![image](https://user-images.githubusercontent.com/90772267/196141912-1cf5b99e-de1f-4c8c-ba2a-0bcf7abe5c7f.png)
+
+
 ### User Test for Low-fi Prototype One
 ### Interview Two
 ### Low-fi Prototype two & Mid-fi Prototype 
