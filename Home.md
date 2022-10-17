@@ -22,6 +22,7 @@ Persona link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Persona-(Week5)
 
 Here is the scenario
 link:
+https://github.com/JerrryCai/DECO3500-Coca/wiki/Requirement-&-Solution-(Week5-Week9)#second-research-progress-week7-week9
 
 ### Link
 https://github.com/JerrryCai/DECO3500-Coca/wiki/Requirement-&-Solution-(Week5-Week9)
