@@ -142,7 +142,7 @@ The average user score for feature-to-end account sharing was 4 out of 5. Most u
 
 Finally, four users indicated that they did not want the ability to change all their passwords with one click and that they did not think this feature was highly used. Three of these users said they would prefer to change their passwords individually. However, one user liked this feature and found it convenient for account management. However, given that this is not technically possible, we have decided to remove this feature.
 
-## High-Fidelity Prototype (week10)
+## High-Fidelity Prototype (week10-11)
 The high-fidelity prototype has already been described in detail above, so this section focuses on the iterative part.
 
 On the home page, the following improvements have been made. The original account library was relatively compact in terms of elements, but this has been redesigned so that the information is more clearly displayed and the buttons have more space to avoid touching by mistake. The navigation bar at the bottom of the screen has also been re-coloured, reducing the amount of colour in the software and making the interface simpler and softer.
@@ -168,7 +168,7 @@ Figure 30 user page
 
 Figure 31 end sharing
 
-## Fourth evaluation (week10)
+## Fourth evaluation (week10-11)
 We designed a special prototype in which the user could observe how the partner's software interface would change according to their actions so that the user could better understand how the program worked, as in Figure 32. we invited six participants to help us with the test. The following tests were conducted:
 
 1.	Have the tester use the prototype and complete these tasks: add an account, share content, generate a memoir and end sharing. And have the user observe the changes that will occur on their partner's phone.
