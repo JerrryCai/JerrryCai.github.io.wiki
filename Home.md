@@ -60,7 +60,7 @@ Below is the first Low-fi Prototype:
 ![image](https://user-images.githubusercontent.com/90772267/196141606-c85a39ba-040e-4449-9089-e1be5658b518.png)
 ![image](https://user-images.githubusercontent.com/90772267/196141912-1cf5b99e-de1f-4c8c-ba2a-0bcf7abe5c7f.png)
 
-Link:
+Link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Evaluation-&-Iteration-(Week-6-to-11)#the-first-version-of-the-low-fidelity-prototype-week7
 
 ### User Test for Low-fi Prototype One
 Based on the feedback we received on stand up this week, we realised that we had focused too much on securing the user's account and neglected people's emotion. For this reason, we conducted a user test and a second round of interviews.
@@ -71,12 +71,12 @@ In the user test, there were some feedbacks from testers:
 
 We were inspired from a idea from some testers that adding some romantic functions in design, such as recording the movies we have seen together.
 
-Link:
+Link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Evaluation-&-Iteration-(Week-6-to-11)#second-evaluation-week8
 
 ### Second Interview 
 For the second interview, we found that users were more concerned about privacy than the security of their accounts. Five of the participants expressed  that they did not want a tracking system. 67% of the interviewees said they would use sharing content feature.
 
-Link:
+Link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Evaluation-&-Iteration-(Week-6-to-11)#second-evaluation-week8
 
 ### Low-fi Prototype two & Mid-fi Prototype 
 In response to the user test and the interview, some changes were made:
@@ -93,7 +93,7 @@ Low-fi Prototype two:
 ![image](https://user-images.githubusercontent.com/90772267/196150635-131076c8-cbd0-420e-a4b0-940c44b998c0.png)
 ![image](https://user-images.githubusercontent.com/90772267/196150711-3e5edf19-e73b-4218-a9f0-9df3aa93552a.png)
 
-Link:
+Link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Evaluation-&-Iteration-(Week-6-to-11)#the-second-version-of-the-low-fidelity-prototype-week8
 
 Mid-fi Prototype:
 
@@ -112,7 +112,7 @@ Mid-fi Prototype:
 
 ![image](https://user-images.githubusercontent.com/90772267/196156322-bbed7377-d794-4dd4-aa49-7ccdf37ef8a0.png)
 
-Link:
+Link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Evaluation-&-Iteration-(Week-6-to-11)#mid-fidelity-prototype-week9
 
 ### User Test for Mid-fi Prototype 
 ![微信图片_20221017210434](https://user-images.githubusercontent.com/90772267/196170056-e86fec22-37e7-4a72-8a92-49382fd25569.jpg)
@@ -123,7 +123,7 @@ Some feedbacks were obtained:
 3. Some users indicated that they did not want the ability to change all their passwords with one click. they would prefer to change their passwords on original account platform individually.
 4. The majority of users suggested not naming the feature 'break up', which they felt had a suggestive connotation.
 
-Link:
+Link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Evaluation-&-Iteration-(Week-6-to-11)#third-evaluation-week9
 
 ### High-fi Prototype
 Based on user Test for Mid-fi Prototype, Some changes were made:
@@ -136,11 +136,13 @@ Based on user Test for Mid-fi Prototype, Some changes were made:
 ![image](https://user-images.githubusercontent.com/90772267/196167365-7f9e23b0-d509-45d6-90b5-0b5487852197.png)
 
 Link:
+https://github.com/JerrryCai/DECO3500-Coca/wiki/Evaluation-&-Iteration-(Week-6-to-11)#high-fidelity-prototype-week10-11
+https://github.com/JerrryCai/DECO3500-Coca/wiki/High-Fidelity-Prototype-(Week-10)
 
 ### User Test for High-fi Prototype
 Users are very satisfied with the share zone. Suggestions were mainly focused on the memory interface and the privacy protection. 
 
-Link:
+Link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Evaluation-&-Iteration-(Week-6-to-11)#fourth-evaluation-week10-11
 
 ## Prototype
 ### Instructions
@@ -156,6 +158,8 @@ Link:
 9. Generating a poster about you and your partner on the memory page;
 10. Go to the personal page to see your personal information;
 11. On the personal page if you want to end relationship with your partner, go to side bar and press the statement of relationship to end relationship;
+
+Link: https://github.com/JerrryCai/DECO3500-Coca/wiki/High-Fidelity-Prototype-(Week-10)
 
 ### Link for High-fi Prototype
 Link：https://xd.adobe.com/view/d4c78360-d76d-41f7-ae98-f7877419aa65-8194/
