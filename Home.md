@@ -38,7 +38,7 @@ link:
 
 ### First Interview
 Findings:
-1. Users have a high level of trust in their partner in a sharing relationship, but their trust in their partner decreases after a break-up;
+1. Users have a high level of trust with their partner, but their trust with their partner decreases after a break-up;
 2. Account security issues;
 3. Users think troublesome to share their accounts individually many times;
 
