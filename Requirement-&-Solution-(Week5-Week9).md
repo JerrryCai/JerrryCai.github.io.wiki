@@ -1,9 +1,8 @@
 ## **First research progress (Week5-Week6)**
-From literature review and first interview, there were some problems found. Firstly, there was a risk of account security if couple broke up and they knew each other’s accounts’ password or people’s passwords were leaked. Secondly, when people wanted to share their accounts with others except a family, there were many steps to finish sharing. Finally, when couple shared some accounts like social media, some private issues appeared.  
+From literature review and first interview, there were some problems found. Firstly, there was a risk of account security if couple broke up and they knew each other’s accounts’ password or people’s passwords were leaked. Besides, users do not have a sense of ending account sharing, which may lead to account security issues arise. Secondly, when people wanted to share their accounts with others except a family, there were many steps to finish sharing. 
 
 Below were solutions from requirements based on first research progress: 
-![image](https://user-images.githubusercontent.com/90772267/196046425-05472b1d-e82e-4e73-80a8-799f37fa7006.png)
-
+![image](https://user-images.githubusercontent.com/90772267/196135422-b920cc71-cbd7-42f2-a197-27eca94870fb.png)
 
 ## **Second research Progress (Week7-Week9)**
 After the first evaluation from user test for low-fi prototype, testers complained that the kick-out function and decision of how long to share would cause distrust between a couple. Solutions did not consider couples’ emotion. Therefore, A second interview was conducted. There were some new opportunities and problems in this interview. Considering couples’ emotion, we will not focus on the risk of account security when they are sharing accounts to avoid cause distrust of couples.
