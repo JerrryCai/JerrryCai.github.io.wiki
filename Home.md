@@ -28,13 +28,21 @@ https://github.com/JerrryCai/DECO3500-Coca/wiki/Requirement-&-Solution-(Week5-We
 
 ## Process
 ### Literature Review
-Findings：
+Findings for opportunies：
+1. Sharing accounts can enhance users’ relationships;
+2. A lot of people focus on the security of accounts when sharing accounts;
+3. There is a need to manage users’ entertainment accounts;
+3. There is a need to monitor accounts when user stop sharing accounts for users who have shared accounts;
+
+link:
 
 ### Interview One
 Findings:
 1. Users have a high level of trust in their partner in a sharing relationship, but their trust in their partner decreases after a break-up;
 2. Account security issues;
 3. Users think troublesome to share their accounts individually many times;
+
+Link:
 
 ### Low-fi Prototype One
 Based on these issues, our team felt that there was a need to provide users with a good and secure account management program. 
@@ -47,6 +55,8 @@ Below is the first Low-fi Prototype:
 ![image](https://user-images.githubusercontent.com/90772267/196141606-c85a39ba-040e-4449-9089-e1be5658b518.png)
 ![image](https://user-images.githubusercontent.com/90772267/196141912-1cf5b99e-de1f-4c8c-ba2a-0bcf7abe5c7f.png)
 
+Link:
+
 ### User Test for Low-fi Prototype One
 Based on the feedback we received on stand up this week, we realised that we had focused too much on securing the user's account and neglected people's emotion. For this reason, we conducted a user test and a second round of interviews.
 
@@ -56,8 +66,12 @@ In the user test, there were some feedbacks from testers:
 
 We were inspired from a idea from some testers that adding some romantic functions in design, such as recording the movies we have seen together.
 
+Link:
+
 ### Interview Two
 For the second interview, we found that users were more concerned about privacy than the security of their accounts. Five of the participants expressed  that they did not want a tracking system. 67% of the interviewees said they would use sharing content feature.
+
+Link:
 
 ### Low-fi Prototype two & Mid-fi Prototype 
 In response to the user test and the interview, some changes were made:
@@ -73,6 +87,8 @@ Low-fi Prototype two:
 ![image](https://user-images.githubusercontent.com/90772267/196150566-eb52b9f4-72d2-482b-bbdc-a0011908e411.png)
 ![image](https://user-images.githubusercontent.com/90772267/196150635-131076c8-cbd0-420e-a4b0-940c44b998c0.png)
 ![image](https://user-images.githubusercontent.com/90772267/196150711-3e5edf19-e73b-4218-a9f0-9df3aa93552a.png)
+
+Link:
 
 Mid-fi Prototype:
 
@@ -91,6 +107,8 @@ Mid-fi Prototype:
 
 ![image](https://user-images.githubusercontent.com/90772267/196156322-bbed7377-d794-4dd4-aa49-7ccdf37ef8a0.png)
 
+Link:
+
 ### User Test for Mid-fi Prototype 
 ![微信图片_20221017210434](https://user-images.githubusercontent.com/90772267/196170056-e86fec22-37e7-4a72-8a92-49382fd25569.jpg)
 
@@ -99,6 +117,8 @@ Some feedbacks were obtained:
 2. Some users felt that the function was no different from the sharing function on other social media apps. However, some users thought that sharing things on other social apps could easily be covered by the chat. Therefore, we thought to make some improvements to this function. 
 3. Some users indicated that they did not want the ability to change all their passwords with one click. they would prefer to change their passwords on original account platform individually.
 4. The majority of users suggested not naming the feature 'break up', which they felt had a suggestive connotation.
+
+Link:
 
 ### High-fi Prototype
 Based on user Test for Mid-fi Prototype, Some changes were made:
@@ -110,8 +130,12 @@ Based on user Test for Mid-fi Prototype, Some changes were made:
 ![image](https://user-images.githubusercontent.com/90772267/196167344-f4926a90-202b-4f8b-977f-33badf207aa5.png)
 ![image](https://user-images.githubusercontent.com/90772267/196167365-7f9e23b0-d509-45d6-90b5-0b5487852197.png)
 
+Link:
+
 ### User Test for High-fi Prototype
 Users are very satisfied with the share zone. Suggestions were mainly focused on the memory interface and the privacy protection. 
+
+Link:
 
 ## Prototype
 ### Instructions
