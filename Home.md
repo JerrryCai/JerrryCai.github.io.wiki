@@ -89,6 +89,7 @@ Mid-fi Prototype:
 ![image](https://user-images.githubusercontent.com/90772267/196156322-bbed7377-d794-4dd4-aa49-7ccdf37ef8a0.png)
 
 ### User Test for Mid-fi Prototype 
+![微信图片_20221017210434](https://user-images.githubusercontent.com/90772267/196170056-e86fec22-37e7-4a72-8a92-49382fd25569.jpg)
 
 Some feedbacks were obtained:
 1. All users loved sharing accounts and contents.
