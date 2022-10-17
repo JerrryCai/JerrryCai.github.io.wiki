@@ -1,4 +1,3 @@
-# Evaluation & Iteration
 The share zone app went through a total of 4 iterations. During the iteration process, our team conducted three user tests and one interview to understand user needs better, understand how our features affect user emotions and evaluate our prototype. The process of iterating and assessing the software is illustrated below.
 
 ## First evaluation (week6)
