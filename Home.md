@@ -114,11 +114,16 @@ Users are very satisfied with the share zone. Suggestions were mainly focused on
 ### Instructions
 1. Log in；
 2. Searching your partner；
-3. Adding accounts;
-4. Using shared accounts from your partner;
-5. Sharing interesting contents with your partner;
-6. generating a poster;
-7.
+3. On the home page, you can add accounts like the Netflix account to share;
+4. On the home page you can Use shared accounts like a Apple Music account from your partner;
+5. Go to Apple Music with the sharing account;
+6. Sharing interesting music with your partner;
+6. Leave a message to your partner for the sharing music;
+7. Return to the memory page;
+8. Viewing shared contents on the memory page;
+9. Generating a poster about you and your partner on the memory page;
+10. Go to the personal page to see your personal information;
+11. On the personal page if you want to end relationship with your partner, go to side bar and press the statement of relationship to end relationship;
 
 ### Link for High-fi Prototype
 Link：https://xd.adobe.com/view/d4c78360-d76d-41f7-ae98-f7877419aa65-8194/
