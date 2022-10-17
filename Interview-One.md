@@ -1,5 +1,4 @@
-# Interview One
-## First-round interview
+# First-round interview
 We invited 16 participants, including nine males and seven females. Our interviews are primarily conducted via video calls, face-to-face and Zoom. 
 
 Based on the first interview, it was clear that most respondents had the experience of account sharing and that their partner was an accepted recipient of the sharing. They would trust their partner more to share their account, which aligns with our theme. The survey also revealed that most of the accounts shared were for entertainment-related applications (especially those based on streaming services). This shows that the respondents are security conscious and pay more attention to protecting their privacy and information when sharing their accounts. Most interviewees said it would be a good application that makes account sharing convenient. They do not need to enter passwords or get SMS messages once and once again. Additionally, it can protect passwords and is easy to use. While many said how to maintain privacy between each other needs to be focused on.
@@ -57,7 +56,7 @@ By asking why some participants will hopefully know the status of others in real
 * I hope the account records are not synced and have their separate data.
 
 
-## Second-round Interview
+# Second-round Interview
 
 There were 12 participants in total, 6 men and 6 women. Our sharing took place mainly through video calls, face-to-face and zoom. In contrast to the first interview, we focused more on the emotional aspect of the users' research, aiming to get more feedback on the social aspect and to make our app more social. The survey found that all users would share entertainment accounts, especially with their partners, would include more trust, and some respondents said they would share more with their partners than their friends. The two main components in terms of motivation for sharing are expressing trust and being able to save money.
 
