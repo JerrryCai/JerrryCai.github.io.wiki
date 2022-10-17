@@ -36,7 +36,7 @@ Findings for opportunies：
 
 link:
 
-### Interview One
+### First Interview
 Findings:
 1. Users have a high level of trust in their partner in a sharing relationship, but their trust in their partner decreases after a break-up;
 2. Account security issues;
@@ -68,7 +68,7 @@ We were inspired from a idea from some testers that adding some romantic functio
 
 Link:
 
-### Interview Two
+### Second Interview 
 For the second interview, we found that users were more concerned about privacy than the security of their accounts. Five of the participants expressed  that they did not want a tracking system. 67% of the interviewees said they would use sharing content feature.
 
 Link:
