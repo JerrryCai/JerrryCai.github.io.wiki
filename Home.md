@@ -37,7 +37,10 @@ Findings:
 3. Users think troublesome to share their accounts individually many times;
 
 ### Low-fi Prototype One
-Based on these issues, our team felt that there was a need to provide users with a good and secure account management program. To protect users' accounts, they could log in to the software they wanted to share their accounts with directly through the share zone, replacing the account and password sharing method. And to better monitor accounts, we have added a tracking system to share zone that allows users to see who is using their account. In addition to this, we have listened to our users and added a time limit to the original end of sharing feature. The time limit is set when an account is shared with someone else and will automatically end the sharing when the time is up, eliminating the embarrassment of the user having to actively end the sharing of their account.
+Based on these issues, our team felt that there was a need to provide users with a good and secure account management program. 
+1. To protect users' accounts, they could log in to the shared accounts directly through the share zone, replacing the account and password sharing method;
+2. tracking system that allows users to see who is using their account;
+3. time limit to the original end of sharing feature. Sharing accounts will automatically end when the time is up;
 
 Below is the first Low-fi Prototype:
 ![image](https://user-images.githubusercontent.com/90772267/196141570-548de683-c89c-45d2-b2a2-42e7e1c8f9c3.png)
