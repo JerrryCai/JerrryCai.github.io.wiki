@@ -61,6 +61,7 @@ By combining the user test with the interviews, we found that users have a high 
 By combining the user test with the interviews, we found that users have a high level of trust in their partners. As a result they would reject some of the transitional protection features in the program, which they saw as questioning their trust in each other. In response, we decided to set the function to end sharing in a less obvious place. We also decided to remove the ability to show each other's online status, as users felt that this feature invaded their privacy. Finally, we intend to add content sharing so that users can repost interesting content they have viewed in other apps to their dedicated couples' space, increasing interaction and thus enhancing their relationship with their partner.
 
 Low-fi Prototype two:
+
 ![image](https://user-images.githubusercontent.com/90772267/196150036-c9130753-a3d0-4593-94ae-87812b0d47cf.png)
 ![image](https://user-images.githubusercontent.com/90772267/196150367-0c332370-1222-42e6-b98a-50212e5da04c.png)
 ![image](https://user-images.githubusercontent.com/90772267/196150510-b03f8e63-e681-401a-ac34-e78ef2e5adda.png)
@@ -69,15 +70,20 @@ Low-fi Prototype two:
 ![image](https://user-images.githubusercontent.com/90772267/196150711-3e5edf19-e73b-4218-a9f0-9df3aa93552a.png)
 
 Mid-fi Prototype:
+
 In the mid-fidelity prototype, we have enriched the content of the prototype and presented the interaction of the application in a more complete way. We have taken advice from user testing when designing prototypes and have chosen brighter and gentler colours and used rounded corners to give the interface a softer look.
 
 1. Log in page: users can add their own partner when logging in and registering, as shown in the image.
+
 ![image](https://user-images.githubusercontent.com/90772267/196152543-11ac51f9-b9d8-4bad-b37e-3347f6ba55a3.png)
 2. Home Page: once users have clicked on the Add account button, they can add the software to the account library. Users do not have to enter passwords again when using the accounts shared. 
+
 ![image](https://user-images.githubusercontent.com/90772267/196154810-f5d585b9-e9fc-4000-be59-0ac6c4d40490.png)
 3. Memory page: Userd can then share  favourite content on the memory page via the share button below with their partner to enjoy. They can also leave comments when sharing.
+
 ![image](https://user-images.githubusercontent.com/90772267/196155102-3dedd79a-ecda-4395-b237-5f592eb5e673.png)
 4. Personal page: In the user interface, we have placed the button to end the shared relationship in the left pull-down menu bar. This is so that the button is not too obvious and also to prevent users from touching it by mistake.
+
 ![image](https://user-images.githubusercontent.com/90772267/196156322-bbed7377-d794-4dd4-aa49-7ccdf37ef8a0.png)
 
 ### User Test for Mid-fi Prototype 
