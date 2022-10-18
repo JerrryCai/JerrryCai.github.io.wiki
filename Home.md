@@ -3,7 +3,7 @@
 ![postern_画板 1](https://user-images.githubusercontent.com/90772267/196047303-05e575ee-ae21-475c-86f0-c5f4876a6687.jpg)
 ## Summary
 ### Target user
-**Coupe**
+**Couple**
 ![pexels-min-an-1004014](https://user-images.githubusercontent.com/90772267/196050156-e487c416-4c46-41cd-a750-a5763fc2ff20.jpg)
 ![persona_画板 1](https://user-images.githubusercontent.com/90772267/196188100-9cd5ce65-3482-4d07-8c1c-77307481785a.jpg)
 ![persona_画板 1 副本](https://user-images.githubusercontent.com/90772267/196188114-db71d436-29bd-4447-87f7-e89b944fa75d.jpg)
