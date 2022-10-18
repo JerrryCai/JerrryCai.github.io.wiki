@@ -165,6 +165,7 @@ Link: https://github.com/JerrryCai/DECO3500-Coca/wiki/High-Fidelity-Prototype-(W
 Link：https://xd.adobe.com/view/d4c78360-d76d-41f7-ae98-f7877419aa65-8194/
 
 ### Link for functional Prototype
+Link: https://jerrrycai.github.io/DECO3500-coca/
 
 
 ## Team collaboration
