@@ -39,7 +39,7 @@ Findings for opportunities：
 3. There is a need to manage users’ entertainment accounts;
 3. There is a need to monitor accounts when users stop sharing accounts for users who have shared accounts;
 
-link:
+link:https://github.com/JerrryCai/DECO3500-Coca/wiki/Domain-Research-(Week-5-to-8)#first-round-interview
 
 ### First Interview
 Findings:
