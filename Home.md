@@ -39,7 +39,7 @@ Findings for opportunities：
 3. There is a need to manage users’ entertainment accounts;
 3. There is a need to monitor accounts when users stop sharing accounts for users who have shared accounts;
 
-link:
+link:https://github.com/JerrryCai/DECO3500-Coca/wiki#literature-review
 
 ### First Interview
 Findings:
@@ -165,6 +165,7 @@ Link: https://github.com/JerrryCai/DECO3500-Coca/wiki/High-Fidelity-Prototype-(W
 Link：https://xd.adobe.com/view/d4c78360-d76d-41f7-ae98-f7877419aa65-8194/
 
 ### Link for functional Prototype
+
 
 ## Team collaboration
 ### Yangxi Wang
