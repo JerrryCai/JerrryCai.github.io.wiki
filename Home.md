@@ -26,7 +26,7 @@ Persona link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Persona-(Week5)
 5. Users can decide to stop sharing accounts when they break up with their partner;
 
 Here is the scenario
-link:https://github.com/JerrryCai/DECO3500-Coca/wiki/Persona-&-Scenario#scenario
+link:https://github.com/JerrryCai/JerrryCai.github.io/wiki/Scenario-(Week-9)
 
 ### Link
 https://github.com/JerrryCai/DECO3500-Coca/wiki/Requirement-&-Solution-(Week5-Week9)
