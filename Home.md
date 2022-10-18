@@ -26,7 +26,7 @@ Persona link: https://github.com/JerrryCai/DECO3500-Coca/wiki/Persona-(Week5)
 5. Users can decide to stop sharing accounts when they break up with their partner;
 
 Here is the scenario
-link:
+link:https://github.com/JerrryCai/DECO3500-Coca/wiki/Persona-&-Scenario#scenario
 
 ### Link
 https://github.com/JerrryCai/DECO3500-Coca/wiki/Requirement-&-Solution-(Week5-Week9)
@@ -39,7 +39,7 @@ Findings for opportunities：
 3. There is a need to manage users’ entertainment accounts;
 3. There is a need to monitor accounts when users stop sharing accounts for users who have shared accounts;
 
-link:https://github.com/JerrryCai/DECO3500-Coca/wiki/Domain-Research-(Week-5-to-8)#first-round-interview
+link:
 
 ### First Interview
 Findings:
@@ -47,7 +47,7 @@ Findings:
 2. Account security issues;
 3. Users think it troublesome to share their accounts individually many times;
 
-Link:
+Link:https://github.com/JerrryCai/DECO3500-Coca/wiki/Domain-Research-(Week-5-to-8)#first-round-interview
 
 ### Low-fi Prototype One
 Based on these issues, our team felt that there was a need to provide users with a good and secure account management program. 
