@@ -1,7 +1,11 @@
 # Welcome to the DECO3500-Coca wiki!
 ## Poster
 ![postern_画板 1](https://user-images.githubusercontent.com/90772267/196047303-05e575ee-ae21-475c-86f0-c5f4876a6687.jpg)
-## Kickstart Video
+## Kickstarter Video
+
+https://user-images.githubusercontent.com/90772267/196893869-00d76f8e-d38c-4616-ba4f-94cfed75281a.mp4
+
+
 ## Summary
 ### Target user
 **Couple**
